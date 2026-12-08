@@ -2,7 +2,7 @@
 ## AIM
 To perform and verify circular convolution operation of two given sequences using SCILAB.
 ## APPARATUS REQUIRED
-PC installed with SCILAB
+PC installed with SCILAB.
 ## PROGRAM:
 ## CIRCULAR CONVOLUTION
 <br>
